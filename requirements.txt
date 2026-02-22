@@ -1,0 +1,7 @@
+ultralytics==8.4.12
+numpy
+pillow
+pandas
+matplotlib
+streamlit
+pydicom

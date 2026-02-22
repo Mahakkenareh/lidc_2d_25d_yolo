@@ -1,0 +1,27 @@
+[
+  [
+    56,
+    "/home/mahak/Desktop/manifest-1600709154662/LIDC-IDRI/LIDC-IDRI-0056/01-01-2000-NA-NA-35375/3000535.000000-NA-98069/1-007.dcm",
+    "The number of bytes of pixel data is less than expected (251810 vs 524288 bytes) - the dataset may be corrupted, have an invalid group 0028 element value, or the transfer syntax may be incorrect"
+  ],
+  [
+    56,
+    "/home/mahak/Desktop/manifest-1600709154662/LIDC-IDRI/LIDC-IDRI-0056/01-01-2000-NA-NA-35375/3000535.000000-NA-98069/1-083.dcm",
+    "The number of bytes of pixel data is less than expected (264094 vs 524288 bytes) - the dataset may be corrupted, have an invalid group 0028 element value, or the transfer syntax may be incorrect"
+  ],
+  [
+    57,
+    "/home/mahak/Desktop/manifest-1600709154662/LIDC-IDRI/LIDC-IDRI-0057/01-01-2000-NA-NA-03262/3000514.000000-NA-56951/1-007.dcm",
+    "The number of bytes of pixel data is less than expected (87982 vs 524288 bytes) - the dataset may be corrupted, have an invalid group 0028 element value, or the transfer syntax may be incorrect"
+  ],
+  [
+    57,
+    "/home/mahak/Desktop/manifest-1600709154662/LIDC-IDRI/LIDC-IDRI-0057/01-01-2000-NA-NA-03262/3000514.000000-NA-56951/1-240.dcm",
+    "The number of bytes of pixel data is less than expected (280488 vs 524288 bytes) - the dataset may be corrupted, have an invalid group 0028 element value, or the transfer syntax may be incorrect"
+  ],
+  [
+    57,
+    "/home/mahak/Desktop/manifest-1600709154662/LIDC-IDRI/LIDC-IDRI-0057/01-01-2000-NA-NA-03262/3000514.000000-NA-56951/1-182.dcm",
+    "The number of bytes of pixel data is less than expected (403368 vs 524288 bytes) - the dataset may be corrupted, have an invalid group 0028 element value, or the transfer syntax may be incorrect"
+  ]
+]

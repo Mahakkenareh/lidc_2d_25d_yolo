@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Ultralytics / YOLO runs
+runs/
+wandb/
+
+# Datasets (do not upload)
+LIDC-IDRI/
+dataset*/
+*dataset*/
+2d_test/
+25d_test/
+images/
+labels/
+*.cache
+
+# Large medical files
+*.dcm
+*.nii
+*.nii.gz
+
+# Logs
+*.log
+
+# Secrets
+*.env
